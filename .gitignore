@@ -1,0 +1,24 @@
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model files
+*.pkl
+*.joblib
+*.h5
+
+# Large datasets
+data/
+data1/
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
