@@ -29,7 +29,7 @@ districts = districts.dropna().drop_duplicates()
 # North Indian states and Union Territories
 # South Indian states
 south_states = [
-    "Andhra Pradesh",
+    "Andhra Pardesh",
     "Karnataka",
     "Kerala",
     "Tamil Nadu",
