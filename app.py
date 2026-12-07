@@ -22,7 +22,7 @@ model = saved["model"]
 targets = saved["target_columns"]
 features = saved["feature_columns"]
 
-df = pd.read_csv("data1/cleaned_india_weather.csv")
+df = pd.read_csv("data/cleaned_weather.csv")
 df["date"] = pd.to_datetime(df["date"])
 
 # Select location
