@@ -9,7 +9,7 @@ from sklearn.compose import ColumnTransformer
 from sklearn.pipeline import Pipeline
 
 # 1. Load dataset
-df = pd.read_csv("data1/cleaned_india_weather.csv")
+df = pd.read_csv("data/cleaned_weather.csv")
 
 targets = [
     "mean_temperature_c", "max_temperature_c",
